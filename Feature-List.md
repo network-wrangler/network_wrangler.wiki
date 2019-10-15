@@ -1,16 +1,19 @@
 # Completed
 
-Scenario creation
-Scenario tiering
-Roadway attribute change
-Parallel Managed lanes
-Roadway addition
-Roadway deletion
-Transit attribute change
+* Scenario creation
+* Scenario tiering
+* Roadway attribute change
+* Parallel Managed lanes
+* Roadway addition
+* Roadway deletion
+* Transit attribute change
 
 # Queued
 
-Roadway shape change
-Transit shape change
+* Roadway shape change
+* Transit shape change
 
 # Backlog
+
+* Reporing
+* Error checking (need to think of a comprehensive list of what we want to check for)
