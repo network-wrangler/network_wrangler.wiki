@@ -23,7 +23,7 @@
 [ ] Stable model Node numbering   
 [ ] Network validity/Error checking (need to think of a comprehensive list of what we want to check for)   
 
-# Future Roadmap
-[ ] Performance profiling (speed and memory)
-[ ] Allow more projects defined in python
-[ ] Transit network merging
+# Future Roadmap  
+[ ] Performance profiling (speed and memory)  
+[ ] Allow more projects defined in python  
+[ ] Transit network merging 
