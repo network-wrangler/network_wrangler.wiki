@@ -12,7 +12,7 @@
 
 [x] Roadway shape change  
 [x] Transit shape change  
-[x] Documentation draft 
+[x] Documentation draft   
 [x] Managed lane dual network output  
 
 # Backlog
